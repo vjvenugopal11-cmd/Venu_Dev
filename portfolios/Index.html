@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venu Gopal — Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<div class="mesh"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+<div class="grain"></div>
+<div class="torch" id="torch"></div>
+<div class="progress" id="progress"></div>
+
+<nav id="nav">
+  <div class="logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">Venu<span>.dev</span></div>
+  <div class="navlinks">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="assets/Home.png"alt="Venu Gopal" class="hero-img" id="heroImg">
+  <div class="hero-grain"></div>
+  <div class="hero-content">
+    <div class="wrap" style="padding:0;">
+      <div class="eyebrow">Full Stack Developer — Chennai, India</div>
+      <h1>
+        <span class="line"><span>Venu</span></span>
+        <span class="line"><span>Gopal</span></span>
+      </h1>
+      <div class="role-line"><span class="prompt">&gt;</span><span id="typed"></span></div>
+      <p class="hero-sub">I build responsive, real-time web applications — turning logic into interfaces people actually enjoy using.</p>
+      <div class="hero-cta">
+        <a href="#work" class="btn btn-primary">View Work</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Scroll</span><div class="stick"></div></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap zoom-wrap">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <img src="assets/About.jpg" alt="">
+        <span class="corner br"></span>
+      </div>
+      <div class="about-text">
+        <div class="tag reveal">About</div>
+        <h2 class="reveal" style="margin-bottom:24px;">Mindset is everything — <br>the rest is syntax.</h2>
+        <p class="reveal"><strong>Aspiring Full Stack Developer</strong> with hands-on knowledge in Java, JavaScript, React.js, Node.js, Express.js, MongoDB and REST APIs. I care about building responsive web applications and real-time communication systems, backed by a strong grip on OOP concepts and web fundamentals.</p>
+        <p class="reveal">Currently sharpening my craft one project at a time, with a genuine passion for continuous learning and contributing to scalable, real-world applications.</p>
+        <div class="facts reveal">
+          <div><div class="fact-label">Location</div><div class="fact-value">Arumbakkam, Chennai, Tamil Nadu</div></div>
+          <div><div class="fact-label">Education</div><div class="fact-value">B.E. Electronics &amp; Communication</div></div>
+          <div><div class="fact-label">Focus</div><div class="fact-value">Full Stack (MERN-adjacent)</div></div>
+          <div><div class="fact-label">Status</div><div class="fact-value">Open to opportunities</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap zoom-wrap">
+    <div class="section-head reveal">
+      <div class="tag">Skills</div>
+      <h2>Tools of the trade</h2>
+    </div>
+    <div class="skills-grid reveal">
+      <div class="skill-card">
+        <span class="num">01 / Languages</span>
+        <h3>Core</h3>
+        <div class="chip-row"><span class="chip">Java</span><span class="chip">JavaScript</span></div>
+      </div>
+      <div class="skill-card">
+        <span class="num">02 / Frontend</span>
+        <h3>Interface</h3>
+        <div class="chip-row"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">React.js</span><span class="chip">Bootstrap</span></div>
+      </div>
+      <div class="skill-card">
+        <span class="num">03 / Backend</span>
+        <h3>Server</h3>
+        <div class="chip-row"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">REST APIs</span></div>
+      </div>
+      <div class="skill-card">
+        <span class="num">04 / Database</span>
+        <h3>Storage</h3>
+        <div class="chip-row"><span class="chip">MongoDB</span><span class="chip">SQL</span></div>
+      </div>
+      <div class="skill-card">
+        <span class="num">05 / Tools</span>
+        <h3>Workflow</h3>
+        <div class="chip-row"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">NPM</span><span class="chip">WordPress</span></div>
+      </div>
+      <div class="skill-card">
+        <span class="num">06 / Concepts</span>
+        <h3>Foundations</h3>
+        <div class="chip-row"><span class="chip">OOP</span><span class="chip">Data Structures</span><span class="chip">Responsive Design</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<!-- Each project is wrapped in an <a> tag with a default href="#".
+     Replace href="#" with your live project URL / GitHub repo link when ready. -->
+<section id="work">
+  <div class="wrap zoom-wrap">
+    <div class="section-head reveal">
+      <div class="tag">Selected Work</div>
+      <h2>Things I've built</h2>
+    </div>
+    <div class="projects-wrap reveal">
+
+      <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="Open Java Peer-to-Peer Chat Application project">
+        <div class="project">
+          <div class="project-file">chat-app.java <span class="view-arrow">view →</span></div>
+          <div>
+            <h3>Java Peer-to-Peer Chat Application</h3>
+            <p>A real-time multi-user chat app built with Java Socket Programming and multithreading, using a client-server architecture for simultaneous communication. Interactive GUI built with Java AWT, with exception handling for stability.</p>
+            <div class="chip-row"><span class="chip">Java</span><span class="chip">Sockets</span><span class="chip">Multithreading</span><span class="chip">AWT</span></div>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="Open Todoist Web Application project">
+        <div class="project">
+          <div class="project-file">todoist.web.js <span class="view-arrow">view →</span></div>
+          <div>
+            <h3>Todoist Web Application</h3>
+            <p>A responsive task management app with add, delete, and completion features, persisted via Local Storage. Clean UI designed around everyday usability.</p>
+            <div class="chip-row"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Local Storage</span></div>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="Open Personal Portfolio Website project">
+        <div class="project">
+          <div class="project-file">portfolio.index.html <span class="view-arrow">view →</span></div>
+          <div>
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive portfolio built mobile-first, showcasing projects and technical skills — optimized for performance and accessibility.</p>
+            <div class="chip-row"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Responsive Design</span></div>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION / STRENGTHS -->
+<section id="education">
+  <div class="wrap zoom-wrap">
+    <div class="edu-grid">
+      <div class="reveal">
+        <div class="tag">Education</div>
+        <h2 style="margin-bottom:24px;">Foundation</h2>
+        <div class="edu-card">
+          <div class="school">Mahendra Engineering College</div>
+          <div class="degree">B.E. Electronics and Communication Engineering</div>
+          <div class="edu-meta">
+            <div><b>2021–25</b>Duration</div>
+            <div><b>7.43</b>CGPA</div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="tag">Strengths</div>
+        <h2 style="margin-bottom:24px;">What I bring</h2>
+        <div class="strength-list">
+          <div class="strength"><span class="dot"></span><p>Quick learner with strong problem-solving ability</p></div>
+          <div class="strength"><span class="dot"></span><p>Team collaboration and clear communication</p></div>
+          <div class="strength"><span class="dot"></span><p>Genuine passion for coding and continuous learning</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING BANNER -->
+<section class="closing reveal">
+<img src="assets/contant.png" alt="">
+  <div class="closing-content">
+    <div class="big">Let's build something.</div>
+    <div class="sub">Available for full stack roles &amp; freelance work</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<footer id="contact">
+  <div class="footer-glow"></div>
+  <img class="footer-photo" src="assets/footer.jpg" alt="">
+  <div class="wrap">
+    <div class="contact-card reveal zoom-wrap">
+      <div class="contact-photo-ring"><div class="inner">
+        <img src="assets/contect.jpg" alt="">
+      </div></div>
+      
+        <div class="status-pill"><span class="dot"></span>Open to opportunities</div>
+      <div class="contact-title">Got a role or project in mind? <span class="accent">Let's talk.</span></div>
+      <p class="contact-sub">Based in Chennai, open to full-time roles and freelance work. Usually replies within a day.</p>
+      <div class="contact-actions">
+        <a href="mailto:vjvenugopal11@gmail.com" class="btn btn-primary">Say Hello</a>
+        <a href="tel:+916379022828" class="btn btn-ghost">Call Me</a>
+      </div>
+      <div class="contact-link-grid">
+        <a href="mailto:vjvenugopal11@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span class="clabel">Email</span>
+          <span class="cvalue">vjvenugopal11@gmail.com</span>
+        </a>
+        <a href="tel:+916379022828">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="clabel">Phone</span>
+          <span class="cvalue">+91 63790 22828</span>
+        </a>
+        <a href="https://github.com/vjvenugopal11-cmd" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          <span class="clabel">GitHub</span>
+          <span class="cvalue">vjvenugopal11-cmd</span>
+        </a>
+        <a href="https://linkedin.com/in/venu-gopal-81045436a" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          <span class="clabel">LinkedIn</span>
+          <span class="cvalue">venu-gopal</span>
+        </a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Venu Gopal. Arumbakkam, Chennai.</span>
+      <span>Built with HTML, CSS &amp; JS.</span>
+    </div>
+  </div>
+</footer>
+</body>
+<script src="Script.js"></script>
+</html>
